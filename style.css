@@ -1,0 +1,128 @@
+h1 {
+    background-color: black;
+    color: white;
+    height: 250px;
+    padding: 75px;
+    text-align: center;
+    background-image: url(https://i.pinimg.com/736x/4d/b2/90/4db2901fe9385834892aa3f2c441c480.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 30px;
+* {
+    margin: 0;
+    padding: 0;
+}
+}
+.title {
+    background: linear-gradient(135deg, rgb(0, 0, 25), rgba(138, 43, 226, 0.75));
+    backdrop-filter: blur (5px);
+    border-radius: 30px;
+    border:  1px solid white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    width: fit-content;
+    padding: 20px;
+    display: flex;
+    margin-top: 150px;
+    margin-left: 0px;
+}
+.redragon, .tdagger{
+   color: white;
+    background: linear-gradient(135deg, rgba(0, 0, 25, 0.75), rgba(138, 43, 226, 0.75));
+    backdrop-filter: blur(5px);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 30px;
+    padding: 20px;
+    width: fit-content;
+    margin-left: 0px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    object-fit: contain;
+    background-color: #000;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a0933 0%, #3b1464 50%, #090514 100%);
+}
+.the-keyboards {
+    display: flex;
+    align-items: center;
+    gap: 350px
+}
+.fantech , .meetion , .aula , .hp{
+   color: white;
+    background: linear-gradient(135deg, rgba(0, 0, 25, 0.75), rgba(138, 43, 226, 0.75));
+    backdrop-filter: blur(5px);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 30px;
+    padding: 20px;
+    width: fit-content;
+    margin-left: 0px; 
+   margin-top: 60px;
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+.the-groub2 {
+     display: flex;
+    align-items: center;
+    gap: 350px
+}
+.groub3 {
+    display: flex;
+    align-items: center;
+    gap: 350px
+}
+.razer , .hyper-x, .epomaker, .RK, .ajass{
+     color: white;
+    background: linear-gradient(135deg, rgba(0, 0, 25, 0.75), rgba(138, 43, 226, 0.75));
+    backdrop-filter: blur(5px);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 30px;
+    padding: 20px;
+    width: fit-content;
+    margin-left: 0px; 
+   margin-top: 60px;
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+.groub4 {
+     display: flex;
+    align-items: center;
+    gap: 350px
+}
+.groub-5 {
+     display: flex;
+    align-items: center;
+    gap: 350px
+}
+.pic1 {
+    border-radius: 30px;
+     width: 400px;       /* عرض موحد لكل الصور */
+  height: 400px;      /* طول موحد لكل الصور */
+  object-fit: cover;  /* بيظبط أبعاد الصورة جوه المقاس من غير ما تتمط */
+  border-radius: 20px;
+}
+.redragon:hover, .tdagger:hover, .razer:hover, .hyper-x:hover, .epomaker:hover, .RK:hover, .ajass:hover, .fantech:hover , .meetion:hover , .aula:hover , .hp:hover {
+    transform: scale(1.06);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.45);
+}
+.the-switches {
+   color: white;
+  background: linear-gradient(135deg, rgba(0, 0, 25, 0.85), rgba(138, 43, 226, 0.85));
+  backdrop-filter: blur(5px);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 22px;
+  font-weight: bold;
+  border-radius: 30px;
+  padding: 20px 45px;
+  width: fit-content;
+  margin: 60px auto 40px auto; /* يجي في نص الشاشة بالظبط */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+.the-switches:hover {
+    transform: scale(1.06);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.45);
+}

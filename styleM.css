@@ -1,0 +1,243 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+   background: linear-gradient(180deg, rgb(255, 98, 0) 0%, rgb(89, 36, 0) 30%, rgb(0, 0, 0) 100%)
+}
+.pic1 {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+   border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+.first {
+  background: linear-gradient(180deg, rgb(255, 102, 0) 15%, rgb(0, 0, 0) 95%);
+  padding: 5px 25px;
+  border-radius: 30px;
+  border: 2px solid black;
+  font-family: "Times New Roman", Times, serif;
+  width: fit-content;
+  margin: 20px auto;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.first:hover {
+  transform: scale(1.06);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.K556-Pro{
+     background: linear-gradient(180deg, rgb(255, 98, 0) 15% , rgb(0, 0, 0) 95%); 
+    border-radius: 30px;
+    width: fit-content;
+    padding: 10px;
+}
+.specs-list {
+  color: #e6e6e6;          /* لون أبيض هادي مريح للعين */
+  font-size: 18px;
+  line-height: 1.8;        /* مسافة مريحة بين السطور */
+  padding-left: 25px;
+}
+
+.specs-list li strong {
+   color: #ffd700; /* لون ذهبي واضح جداً على الأحمر، أو خليه #ffffff أبيض صريح */
+  font-weight: bold;
+}
+.Pro {
+  width: 350px;
+  border-radius: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+.secound {
+    color: rgb(0, 0, 0);
+    font-weight: 700;
+}
+.second {
+   color: rgb(0, 0, 0);
+}
+.KG010 {
+     background: linear-gradient(180deg, rgb(255, 98, 0) 15% , rgb(0, 0, 0) 95%); 
+    width: fit-content;
+    border-radius: 30px;
+    padding: 5px;
+}
+.kg {
+ width: 350px;
+  border-radius: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+.k762 {
+     background: linear-gradient(180deg, rgb(255, 98, 0) 15% , rgb(0, 0, 0) 95%); 
+    width: fit-content;
+    border-radius: 30px;
+    padding: 5px;
+}
+.K762 {
+   color: rgb(0, 0, 0);
+}
+.red-762 {
+     width: 350px;
+  border-radius: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+.the-price{
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.videos-1{
+    color: white;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-weight: 600;
+}
+.the-english-video {
+    border-radius: 30px;
+    transition: transform 0.3s ease,box-shadow 0.3s ease;
+    cursor: pointer;
+    height: auto;
+    width: auto;
+}
+.the-english-video:hover {
+    transform: scale(1.1);
+}
+.red {
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+.secound-a {
+  background: linear-gradient(180deg, rgb(255, 98, 0) 15% , rgb(0, 0, 0) 95%); 
+    backdrop-filter: blur (5px);
+    border-radius: 30px;
+    border:  1px solid black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 700;
+    width: fit-content;
+    padding: 20px;
+    display: flex;
+    margin-left: 380px;
+      width: fit-content;       /* بيخلي المستطيل على قد الكلام بالظبط لا زيادة يمين ولا شمال */
+  margin: 25px auto;        /* بيوسطن الزرار في نص الشاشة بالظبط */
+  padding: 20px 35px;       /* مسافة مريحة حوالين الكلام من جوه */
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+.secound-a:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+.redragon-K673-Pro {
+   color: rgb(0, 0, 0);
+}
+span {
+      color: #ffd700; /* لون ذهبي واضح جداً على الأحمر، أو خليه #ffffff أبيض صريح */
+  font-weight: bold; 
+}
+.container-of-k673-pro {
+    background: linear-gradient(180deg, rgb(255, 98, 0) 15% , rgb(0, 0, 0) 95%); 
+    border-radius: 30px;
+    padding-bottom: 1px;
+}
+.red-763 {
+      width: 350px;
+  border-radius: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  margin-left: 5px;
+}
+.k-673-image-arabic{
+ width: 450px;        /* غيّر الرقم ده براحتك لتكبير أو تصغير الصورة (مثلاً 350px أو 500px) */
+  max-width: 100%;     /* يضمن إن الصورة متخرجش بره الشاشة على الموبايل */
+  height: auto;        /* يحافظ على أبعاد الصورة بدون مطّ */
+  border-radius: 12px; /* يخلي الحواف دائرية وشكلها شيك زي باقي الصور عندك */
+  display: block;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+.the-673-image-english{
+     width: 450px;        /* غيّر الرقم ده براحتك لتكبير أو تصغير الصورة (مثلاً 350px أو 500px) */
+  max-width: 100%;     /* يضمن إن الصورة متخرجش بره الشاشة على الموبايل */
+  height: auto;        /* يحافظ على أبعاد الصورة بدون مطّ */
+  border-radius: 12px; /* يخلي الحواف دائرية وشكلها شيك زي باقي الصور عندك */
+  display: block;
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+.k-673-image-arabic:hover {
+    transform: scale(1.1);
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.5);
+}
+.the-673-image-english:hover {
+    transform: scale(1.1);
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.5);
+}
+.redagon-k617-Fizz {
+    color: rgb(255, 255, 255);
+}
+.ccontainer-of-k617-fizz {
+   background: linear-gradient(180deg, rgb(255, 98, 0) 15% , rgb(0, 0, 0) 95%); 
+    border-radius: 30px;
+    padding-bottom: 1px;
+}
+.container-of-kumura {
+   background: linear-gradient(180deg, rgb(255, 98, 0) 15% , rgb(0, 0, 0) 95%); 
+    border-radius: 30px;
+    padding-bottom: 1px;
+}
+.affiliate-footer {
+  background-color: #111111;
+  color: #cccccc;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  border-top: 1px solid #333333;
+  font-size: 14px;
+}
+.buy-link-amazon {
+    color: #050505;
+    background-color: rgb(255, 196, 0);
+    padding: 8px;
+    border-radius: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    transform: transiton 0.3s ease,box-shadow 0.3s ease;
+    cursor: pointer;
+}
+.buy-link-amazon:hover {
+    transition: scale(1.04);
+    box-shadow: 0 10px 25px;
+}
+.buy-link-noon{
+        color: #050505;
+    background-color: rgb(255, 251, 0);
+    padding: 8px;
+    border-radius: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    transform: transiton 0.3s ease,box-shadow 0.3s ease;
+    cursor: pointer;
+    margin: 50px;
+}
+.buy-link-noon:hover {
+ transform: scale(1.04);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+.buy-link-jumia {
+    color:#FFFFFF;
+    background-color:#F68B1E;
+    padding: 12px;
+    border-radius: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    transform: transition0.3s ease, box-shadow0.3s ease;
+    cursor: pointer;
+}
+.buy-link-jumia:hover {
+    transition: scale(1.4);
+    box-shadow: 0 10px 25px #050505;
+}

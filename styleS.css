@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a0933 0%, #3b1464 50%, #090514 100%);
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.switches-header {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+.switches-header h1 {
+  font-size: 34px;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+.switches-header p {
+  color: #d8c8f0;
+  font-size: 18px;
+}
+
+.switches-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.switch-card {
+  background: rgba(10, 10, 20, 0.85);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  padding: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.switch-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.switch-badge {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.red-bg { background-color: #e60026; color: white; }
+.blue-bg { background-color: #0077ff; color: white; }
+.brown-bg { background-color: #8b4513; color: white; }
+.purple-bg { background-color: #8a2be2; color: white; }
+
+.switch-card h2 {
+  margin-top: 5px;
+  font-size: 22px;
+  color: #ffffff;
+}
+
+.specs-list {
+  color: #e0e0e0;
+  line-height: 1.7;
+  padding-left: 20px;
+}
+
+.spec-label {
+  color: #ffd700;
+  font-weight: bold;
+}
+
+.back-home {
+  text-align: center;
+  margin: 35px 0;
+}
+
+.back-btn {
+  display: inline-block;
+  background-color: #8a2be2;
+  color: white;
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #6c1bb8;
+}
+
+.affiliate-footer {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #cccccc;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 14px;
+}
+.switches-link {
+  text-decoration: none; /* يشيل الخط اللي تحت الكلمة */
+  color: #ffffff;        /* يرجّع لون الكلام أبيض صريح */
+  display: block;
+  width: fit-content;
+  margin: 60px auto 40px auto;
+}
+
+.the-switches {
+  color: #ffffff;
+}
